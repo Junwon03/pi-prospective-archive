@@ -1,0 +1,32 @@
+{
+  "snapshot_id": "2027-01-02T020504Z",
+  "subtrack": "C-US",
+  "spec_version": "SPEC-1.0",
+  "created_at_utc": "2027-01-02T02:05:04.258509+00:00",
+  "code_git_commit": "eba34406664b28e0bf77fa31aeeccbac7d976349",
+  "p99_used": {
+    "rho": 0.25,
+    "psi": 0.1999999999999993,
+    "omega": 18958.8656
+  },
+  "mu_sigma_used": {
+    "mu": 0.03397769653160021,
+    "sigma": 0.038047420246019654
+  },
+  "freeze_date": "2026-08-03",
+  "spec_common_sha256": "89c42b45f2b3901eb4b088f23b923ac220073f4e793eab9d613609c93327ed2f",
+  "spec_subtrack_sha256": "51907b02e7495d73bc556431f2762f8fdd5b34224083add03a37c4781320ae75",
+  "environment_hash": "50f3397e4357a39b6dc27aa6afb36737872de8e0b2aaa2945e2cdf285e40a7da",
+  "snapshot_status": "valid",
+  "supersedes": null,
+  "correction_reason": null,
+  "data_sources": [
+    "DCPF3M",
+    "DFF",
+    "DTB3",
+    "TOTBKCR"
+  ],
+  "raw_sha256": "5849b38d49d166d6c04743a2a9ca7a0c64b195bb9c9251fcbdab5e0f0ec73c7f",
+  "computed_sha256": "414313562be3662a7a274e0cb5baf7185ceb7f169d2fd5b0eeb77db1d1716620",
+  "alert_sha256": "6352b8dccf97d5559bf9983fe592f1b3663e2ef2d816cefee7213309c14f8690"
+}
